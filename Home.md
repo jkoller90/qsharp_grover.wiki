@@ -1,0 +1,1 @@
+This is an implementation of Grover's search on an oracle function as described by Microsoft ([Q# tutorials source](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=2ahUKEwik0a2i0fnmAhUKx1kKHevwBKUQFjAAegQIBhAB&url=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fquantum%2Fquickstarts%2Fsearch&usg=AOvVaw3t7GytseSAIJuCW69QhQvy))
